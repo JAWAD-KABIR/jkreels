@@ -2,12 +2,15 @@
 
 A local-first Windows desktop studio that turns silent craft videos (grooming, car detailing, woodcarving, leather, caps, tattoo, restoration, and more) into narrated 1080×1920 MP4 story videos.
 
+[![CI](https://github.com/JAWAD-KABIR/jkreels/actions/workflows/ci.yml/badge.svg)](https://github.com/JAWAD-KABIR/jkreels/actions/workflows/ci.yml)
 ![Platform: Windows](https://img.shields.io/badge/Platform-Windows%2010%2F11-0f172a?logo=windows&logoColor=white)
 ![Electron: 34](https://img.shields.io/badge/Electron-34-47848f?logo=electron&logoColor=white)
 ![React: 19](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white)
 ![TypeScript: 5](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)
 
-> **Screenshots:** Real app screenshots will live in [`docs/screenshots/`](./docs/screenshots/). See [`docs/screenshots/README.md`](./docs/screenshots/README.md) for the exact 8-shot list.
+![JKReels Desktop Studio — Step 1 Links & Queue](./docs/screenshots/01-links.png)
+
+*Additional populated screenshots (`02`–`03`, `05`–`07`) require sample footage, scripts, and cloned voices; see [`docs/screenshots/README.md`](./docs/screenshots/README.md).*
 
 ---
 
@@ -47,7 +50,14 @@ flowchart LR
 2. **Hook & Order:** Pick the opening clip, check which clips to include, adjust per-clip start/end ranges on the filmstrip scrubber, choose a target duration (`30s`–`120s`, `Auto`, or custom `15s`–`300s`), and start background analysis — or load/run a saved preset in the background.
 3. **Style & Mask:** Design captions (12 templates, 8 presets, 3 animations, 8 fonts, colors, drag position), enable 9:16 background blur or horizontal mirror, add top/bottom split blur masks, place or AI-detect a caption-removal blur box, apply one of 12 color filters, and add an optional static text overlay.
 4. **Viral Script:** Pick one of 13 hook styles (or write a `Custom` style) and a language (`English`, `German`, `Spanish`, `French`). Generate a story script, inspect warnings or scene timestamps, edit text directly, rewrite with an optional instruction, or adapt the script into another language.
+
+   ![JKReels — Step 4 Viral Script](./docs/screenshots/04-viral-script.png)
+
 5. **Render:** Select or clone an AI33 voice and generate narration (max `8,000` characters). Choose background music from the right panel or file picker, balance Voiceover (`0–150%`, played at `1.07x`), Music (`0–100%`), and Original audio (`0–100%`), render your `1080×1920` MP4, and optionally **Save as Preset**.
+
+### Local Agent Access
+
+![JKReels — Local Agent Access Popover](./docs/screenshots/08-agent-access.png)
 
 ---
 
