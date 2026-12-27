@@ -1,6 +1,6 @@
 # Third-Party Notices & Licenses
 
-JKReels' original source code, assets, and documentation are licensed under **All rights reserved** (see [LICENSE](./LICENSE)). All third-party software, libraries, fonts, and media references listed below remain under their respective licenses.
+JKReels' original source code, assets, and documentation are released under the **MIT License** (see [LICENSE](./LICENSE)). All third-party software, libraries, fonts, and media references listed below remain under their respective licenses.
 
 ---
 

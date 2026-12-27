@@ -7,6 +7,7 @@ A local-first Windows desktop studio that turns silent craft videos (grooming, c
 ![Electron: 34](https://img.shields.io/badge/Electron-34-47848f?logo=electron&logoColor=white)
 ![React: 19](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white)
 ![TypeScript: 5](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-15803d.svg)](./LICENSE)
 
 ![JKReels Desktop Studio — Step 1 Links & Queue](./docs/screenshots/01-links.png)
 
@@ -148,7 +149,7 @@ src/
 launch.bat                           # Launches built app from node_modules/electron
 CHANGELOG.md                         # Release notes (1.0.0)
 THIRD_PARTY.md                       # Third-party licenses & notices
-LICENSE                              # All rights reserved
+LICENSE                              # MIT License
 ```
 
 ---
@@ -211,8 +212,6 @@ JKReels has no developer backend, telemetry, or tracking. Settings, API keys, pr
 
 ## License & Credits
 
-Copyright © 2026 `JAWAD-KABIR`. **All rights reserved.** See [LICENSE](./LICENSE).
-
-This repository is made **public for viewing only** — no permission is granted to copy, modify, redistribute, or sell the original JKReels code, assets, or documentation without written permission.
+Released under the [MIT License](./LICENSE) — Copyright © 2026 `JAWAD-KABIR`.
 
 Third-party tools, npm packages, the Sora font, and Pixabay music references retain their own licenses; see [THIRD_PARTY.md](./THIRD_PARTY.md).

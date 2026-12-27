@@ -1,7 +1,7 @@
 {
   "name": "jkreels-desktop",
   "version": "1.0.0",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "description": "Local-first Windows desktop studio for automated 9:16 short-form video creation",
   "main": "./out/main/index.js",
   "author": "JKReels Team",
