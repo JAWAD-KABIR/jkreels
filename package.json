@@ -1,0 +1,103 @@
+{
+  "name": "jkreels-desktop",
+  "version": "1.0.0",
+  "license": "UNLICENSED",
+  "description": "Local-first Windows desktop studio for automated 9:16 short-form video creation",
+  "main": "./out/main/index.js",
+  "author": "JKReels Team",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "typecheck": "tsc --noEmit -p tsconfig.node.json && tsc --noEmit -p tsconfig.web.json",
+    "dist": "npm run typecheck && electron-vite build && electron-builder --win nsis --x64"
+  },
+  "dependencies": {
+    "@electron-toolkit/preload": "^3.0.2",
+    "@electron-toolkit/utils": "^4.0.0",
+    "@fontsource/sora": "^5.3.0",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.16.0",
+    "tailwind-merge": "^2.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "electron": "^34.2.0",
+    "electron-builder": "^26.0.12",
+    "electron-vite": "^6.0.0",
+    "postcss": "^8.5.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0"
+  },
+  "productName": "JKReels",
+  "build": {
+    "appId": "com.jkreels.desktop",
+    "productName": "JKReels",
+    "copyright": "JKReels",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "out/**/*",
+      "package.json",
+      "!**/*.map"
+    ],
+    "extraResources": [
+      {
+        "from": "bin",
+        "to": "bin",
+        "filter": [
+          "ffmpeg.exe",
+          "ffprobe.exe",
+          "yt-dlp.exe"
+        ]
+      },
+      {
+        "from": "assets/fonts",
+        "to": "assets/fonts",
+        "filter": [
+          "**/*.ttf"
+        ]
+      },
+      {
+        "from": "assets/music",
+        "to": "assets/music",
+        "filter": [
+          "*.mp3",
+          "music.json"
+        ]
+      }
+    ],
+    "asar": true,
+    "compression": "normal",
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "JKReels-Setup-${version}.${ext}",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "JKReels",
+      "deleteAppDataOnUninstall": false
+    }
+  }
+}

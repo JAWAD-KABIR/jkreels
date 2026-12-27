@@ -1,0 +1,45 @@
+# Dependencies & build output
+node_modules/
+out/
+dist/
+release/
+build/
+*.tsbuildinfo
+
+# External Windows binaries (download separately; do not commit)
+bin/
+*.exe
+
+# Media & redistributed music tracks
+assets/music/*.mp3
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.m4a
+
+# Local secrets & environment files
+.env
+.env.*
+*.key
+*.pem
+
+# Logs & OS clutter
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & temp files
+.vscode/
+.idea/
+*.tmp
+*.bak
+
+# Internal development notes (keep out of public repo)
+AGENTS.md
+PHASE2_SPEC.md
+phase3.md
+phase3_hotfix.md
+SCRIPT_DNA.md
